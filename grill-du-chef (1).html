@@ -1,0 +1,1065 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Grill du Chef — Café Restaurant à Saada, Dar Bouazza</title>
+<meta name="description" content="Grill du Chef — café restaurant à Saada, Dar Bouazza. Brochettes au charbon de bois, tagines mijotés et café marocain. 4,5★ sur Google, 50–100 MAD/pers.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%2315100D'/%3E%3Cpath d='M50 18c8 12-6 16-6 28 0 8 6 14 14 14s14-7 14-15c0-9-7-13-7-22 9 5 16 16 16 28 0 16-13 29-29 29S22 67 22 51c0-15 11-25 28-33z' fill='%23E1532A'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;800;900&family=Work+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Grill du Chef",
+  "servesCuisine": "Marocaine, Grillades",
+  "telephone": "+212522066911",
+  "priceRange": "50–100 MAD",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "G69G+X3M",
+    "addressLocality": "Saada, Dar Bouazza",
+    "addressRegion": "Casablanca-Settat",
+    "addressCountry": "MA"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.5",
+    "reviewCount": "19",
+    "bestRating": "5"
+  }
+}
+</script>
+
+<style>
+  :root{
+    --ink:#15100D;
+    --ink-soft:#1F1712;
+    --ink-soft-2:#241B15;
+    --ember:#E1532A;
+    --ember-dim:#9C3A20;
+    --saffron:#DCA53F;
+    --zellige:#2E6B5E;
+    --zellige-soft:#3C8576;
+    --parchment:#F4E9D8;
+    --parchment-dim:#B9A98D;
+    --line:rgba(244,233,216,0.12);
+    --line-strong:rgba(244,233,216,0.22);
+    --display:'Unbounded', sans-serif;
+    --body:'Work Sans', sans-serif;
+    --mono:'JetBrains Mono', monospace;
+  }
+
+  *{margin:0;padding:0;box-sizing:border-box;}
+
+  html{scroll-behavior:smooth;}
+
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto;}
+    *{animation-duration:0.01ms !important; animation-iteration-count:1 !important; transition-duration:0.01ms !important;}
+  }
+
+  body{
+    background:var(--ink);
+    color:var(--parchment);
+    font-family:var(--body);
+    line-height:1.6;
+    overflow-x:hidden;
+    position:relative;
+  }
+
+  body::before{
+    content:"";
+    position:fixed;
+    inset:0;
+    pointer-events:none;
+    z-index:2000;
+    opacity:0.035;
+    mix-blend-mode:overlay;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+
+  img{max-width:100%;display:block;}
+  a{color:inherit;text-decoration:none;}
+  ul{list-style:none;}
+  button{font:inherit;cursor:pointer;}
+
+  .wrap{
+    max-width:1180px;
+    margin:0 auto;
+    padding:0 28px;
+  }
+
+  .eyebrow{
+    font-family:var(--mono);
+    font-size:12.5px;
+    letter-spacing:0.18em;
+    text-transform:uppercase;
+    color:var(--saffron);
+    display:flex;
+    align-items:center;
+    gap:10px;
+  }
+  .eyebrow::before{
+    content:"";
+    width:22px;
+    height:1px;
+    background:var(--saffron);
+    display:inline-block;
+  }
+
+  h1,h2,h3{
+    font-family:var(--display);
+    font-weight:800;
+    line-height:1.04;
+    letter-spacing:-0.01em;
+  }
+
+  /* ---------- Grate divider ---------- */
+  .grate{
+    height:34px;
+    width:100%;
+    background:repeating-linear-gradient(
+      to bottom,
+      transparent 0px, transparent 7px,
+      var(--line) 7px, var(--line) 8px
+    );
+    position:relative;
+    opacity:0.7;
+  }
+  .grate .flame-mark{
+    position:absolute;
+    left:50%;
+    top:50%;
+    transform:translate(-50%,-50%);
+    width:34px;height:34px;
+    background:var(--ink);
+    border:1px solid var(--line-strong);
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+  }
+  .grate .flame-mark svg{width:16px;height:16px;}
+
+  /* ---------- Header ---------- */
+  header{
+    position:fixed;
+    top:0;left:0;right:0;
+    z-index:1000;
+    padding:18px 0;
+    transition:background .35s ease, padding .35s ease, border-color .35s ease, backdrop-filter .35s ease;
+    border-bottom:1px solid transparent;
+  }
+  header.scrolled{
+    background:rgba(21,16,13,0.86);
+    backdrop-filter:blur(10px);
+    padding:12px 0;
+    border-bottom:1px solid var(--line);
+  }
+  header .wrap{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+  }
+  .brand{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-family:var(--display);
+    font-weight:800;
+    font-size:16px;
+    letter-spacing:0.01em;
+    text-transform:uppercase;
+  }
+  .brand .mark{
+    width:34px;height:34px;
+    border-radius:9px;
+    background:linear-gradient(155deg, var(--ember), var(--ember-dim));
+    display:flex;align-items:center;justify-content:center;
+    flex-shrink:0;
+  }
+  .brand .mark svg{width:18px;height:18px;}
+  .brand small{
+    display:block;
+    font-family:var(--mono);
+    font-weight:400;
+    text-transform:none;
+    letter-spacing:0;
+    font-size:10.5px;
+    color:var(--parchment-dim);
+  }
+
+  nav.links{
+    display:flex;
+    align-items:center;
+    gap:30px;
+  }
+  nav.links a{
+    font-size:14px;
+    font-weight:500;
+    color:var(--parchment-dim);
+    transition:color .2s ease;
+    position:relative;
+  }
+  nav.links a:hover, nav.links a:focus-visible{color:var(--parchment);}
+  nav.links a:not(.btn)::after{
+    content:"";
+    position:absolute;
+    left:0;bottom:-5px;
+    width:0;height:1px;
+    background:var(--ember);
+    transition:width .25s ease;
+  }
+  nav.links a:not(.btn):hover::after{width:100%;}
+
+  .btn{
+    font-family:var(--mono);
+    font-size:12.5px;
+    letter-spacing:0.04em;
+    padding:11px 20px;
+    border-radius:100px;
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    border:1px solid var(--line-strong);
+    white-space:nowrap;
+    transition:transform .2s ease, background .2s ease, border-color .2s ease;
+  }
+  .btn:hover{transform:translateY(-2px);}
+  .btn:focus-visible{outline:2px solid var(--saffron); outline-offset:2px;}
+  .btn-primary{
+    background:var(--ember);
+    border-color:var(--ember);
+    color:var(--ink);
+    font-weight:600;
+  }
+  .btn-primary:hover{background:#ee6238;}
+  .btn-ghost{
+    color:var(--parchment);
+  }
+  .btn-ghost:hover{border-color:var(--saffron); color:var(--saffron);}
+
+  .burger{
+    display:none;
+    width:38px;height:38px;
+    border-radius:9px;
+    border:1px solid var(--line-strong);
+    background:transparent;
+    align-items:center;
+    justify-content:center;
+    flex-direction:column;
+    gap:5px;
+  }
+  .burger span{width:16px;height:1.5px;background:var(--parchment);display:block;}
+
+  /* ---------- Hero ---------- */
+  .hero{
+    position:relative;
+    min-height:100svh;
+    display:flex;
+    align-items:center;
+    padding:140px 0 80px;
+    overflow:hidden;
+    background:
+      radial-gradient(ellipse 60% 50% at 80% 15%, rgba(225,83,42,0.18), transparent 60%),
+      radial-gradient(ellipse 50% 40% at 10% 90%, rgba(46,107,94,0.16), transparent 60%),
+      var(--ink);
+  }
+  .hero .grate-bg{
+    position:absolute;
+    inset:0;
+    background:repeating-linear-gradient(
+      to bottom,
+      transparent 0px, transparent 38px,
+      var(--line) 38px, var(--line) 39px
+    );
+    opacity:0.5;
+    mask-image:linear-gradient(to bottom, transparent, black 30%, black 80%, transparent);
+  }
+  .embers{position:absolute; inset:0; pointer-events:none;}
+  .ember-particle{
+    position:absolute;
+    bottom:-10px;
+    width:5px;height:5px;
+    border-radius:50%;
+    background:var(--ember);
+    box-shadow:0 0 8px 2px rgba(225,83,42,0.7);
+    animation:rise linear infinite;
+    opacity:0;
+  }
+  .ember-particle:nth-child(odd){background:var(--saffron); box-shadow:0 0 8px 2px rgba(220,165,63,0.6);}
+  @keyframes rise{
+    0%{transform:translateY(0) translateX(0); opacity:0;}
+    10%{opacity:0.9;}
+    90%{opacity:0.4;}
+    100%{transform:translateY(-100vh) translateX(var(--drift,20px)); opacity:0;}
+  }
+
+  .hero-inner{position:relative; z-index:2;}
+
+  .hero-top{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:24px;
+    flex-wrap:wrap;
+    margin-bottom:30px;
+  }
+
+  .seal{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    padding:9px 16px 9px 9px;
+    border:1px solid var(--line-strong);
+    border-radius:100px;
+    background:rgba(244,233,216,0.04);
+  }
+  .seal .ring{
+    width:40px;height:40px;
+    border-radius:50%;
+    border:1.5px solid var(--saffron);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-family:var(--display);
+    font-weight:800;
+    font-size:13px;
+    color:var(--saffron);
+    flex-shrink:0;
+  }
+  .seal .txt{font-size:12.5px; color:var(--parchment-dim); font-family:var(--mono);}
+  .seal .txt strong{color:var(--parchment); font-weight:500;}
+  .seal a{text-decoration:underline; text-underline-offset:3px; text-decoration-color:var(--line-strong);}
+  .seal a:hover{color:var(--saffron);}
+
+  h1.headline{
+    font-size:clamp(48px, 9vw, 108px);
+    color:var(--parchment);
+    text-transform:uppercase;
+    max-width:14ch;
+  }
+  h1.headline em{
+    font-style:normal;
+    color:var(--ember);
+  }
+
+  .hero-sub{
+    margin-top:26px;
+    font-size:18px;
+    color:var(--parchment-dim);
+    max-width:46ch;
+  }
+
+  .hero-meta{
+    display:flex;
+    flex-wrap:wrap;
+    gap:14px 28px;
+    margin-top:34px;
+    font-family:var(--mono);
+    font-size:13px;
+    color:var(--parchment-dim);
+  }
+  .hero-meta .item{display:flex; align-items:center; gap:8px;}
+  .dot-live{
+    width:8px;height:8px;border-radius:50%;
+    background:#69C28A;
+    box-shadow:0 0 0 3px rgba(105,194,138,0.18);
+    flex-shrink:0;
+  }
+
+  .hero-cta{
+    display:flex;
+    flex-wrap:wrap;
+    gap:14px;
+    margin-top:38px;
+  }
+
+  /* ---------- Sections shared ---------- */
+  section{padding:96px 0;}
+  .section-head{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-end;
+    gap:30px;
+    flex-wrap:wrap;
+    margin-bottom:54px;
+  }
+  .section-head h2{font-size:clamp(32px,4.4vw,52px); color:var(--parchment); margin-top:14px; max-width:16ch;}
+  .section-head p{color:var(--parchment-dim); max-width:36ch; font-size:15px;}
+
+  /* ---------- About ---------- */
+  .about{
+    background:var(--ink-soft);
+    border-top:1px solid var(--line);
+    border-bottom:1px solid var(--line);
+  }
+  .about-grid{
+    display:grid;
+    grid-template-columns:1.1fr 0.9fr;
+    gap:60px;
+    align-items:center;
+  }
+  .about-copy p{
+    font-size:17px;
+    color:var(--parchment-dim);
+    margin-bottom:18px;
+    max-width:50ch;
+  }
+  .about-copy p strong{color:var(--parchment); font-weight:600;}
+
+  .stat-row{
+    display:flex;
+    gap:0;
+    margin-top:34px;
+    border-top:1px solid var(--line);
+  }
+  .stat{
+    flex:1;
+    padding:20px 18px 0 0;
+    border-right:1px solid var(--line);
+  }
+  .stat:last-child{border-right:none;}
+  .stat .num{
+    font-family:var(--display);
+    font-weight:800;
+    font-size:30px;
+    color:var(--saffron);
+    display:block;
+  }
+  .stat .lbl{
+    font-family:var(--mono);
+    font-size:11.5px;
+    color:var(--parchment-dim);
+    text-transform:uppercase;
+    letter-spacing:0.06em;
+  }
+
+  .grill-art{
+    aspect-ratio:1/1;
+    border-radius:18px;
+    border:1px solid var(--line-strong);
+    position:relative;
+    overflow:hidden;
+    background:
+      radial-gradient(circle at 50% 65%, rgba(225,83,42,0.35), transparent 60%),
+      var(--ink-soft-2);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+  }
+  .grill-art svg{width:62%; height:62%;}
+
+  /* ---------- Why grid ---------- */
+  .why-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:1px;
+    background:var(--line);
+    border:1px solid var(--line);
+    border-radius:16px;
+    overflow:hidden;
+  }
+  .why-card{
+    background:var(--ink);
+    padding:34px 26px;
+  }
+  .why-card .ic{
+    width:40px;height:40px;
+    margin-bottom:22px;
+    color:var(--ember);
+  }
+  .why-card .ic svg{width:100%;height:100%;}
+  .why-card h3{
+    font-family:var(--body);
+    font-weight:600;
+    font-size:16px;
+    color:var(--parchment);
+    margin-bottom:8px;
+    text-transform:none;
+  }
+  .why-card p{font-size:13.5px; color:var(--parchment-dim);}
+
+  /* ---------- Menu (tickets) ---------- */
+  .menu{background:var(--ink);}
+  .ticket-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:28px;
+  }
+  .ticket{
+    position:relative;
+    background:var(--parchment);
+    color:var(--ink);
+    border-radius:4px;
+    padding:30px 28px 26px;
+  }
+  .ticket::before{
+    content:"";
+    position:absolute;
+    top:-1px;left:0;right:0;
+    height:13px;
+    background-image:radial-gradient(circle, var(--ink) 6px, transparent 6.5px);
+    background-size:26px 26px;
+    background-position:13px -7px;
+    background-repeat:repeat-x;
+  }
+  .ticket-top{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    border-bottom:1px dashed rgba(21,16,13,0.3);
+    padding-bottom:14px;
+    margin-bottom:16px;
+  }
+  .ticket-top .tnum{font-family:var(--mono); font-size:11px; color:var(--ember-dim); letter-spacing:0.04em;}
+  .ticket-top h3{
+    font-family:var(--display);
+    font-weight:800;
+    font-size:21px;
+    text-transform:uppercase;
+    margin-top:4px;
+  }
+  .ticket-row{
+    display:flex;
+    justify-content:space-between;
+    gap:14px;
+    padding:9px 0;
+    border-bottom:1px dotted rgba(21,16,13,0.18);
+    font-size:14.5px;
+  }
+  .ticket-row:last-of-type{border-bottom:none;}
+  .ticket-row .nm{font-weight:500;}
+  .ticket-row .nm span{display:block; font-size:12px; color:rgba(21,16,13,0.55); font-weight:400; margin-top:2px;}
+  .ticket-row .pr{
+    font-family:var(--mono);
+    font-weight:500;
+    white-space:nowrap;
+    color:var(--ember-dim);
+  }
+  .menu-note{
+    margin-top:30px;
+    font-family:var(--mono);
+    font-size:12.5px;
+    color:var(--parchment-dim);
+    text-align:center;
+  }
+
+  /* ---------- Reviews ---------- */
+  .reviews{
+    background:var(--ink-soft);
+    border-top:1px solid var(--line);
+    border-bottom:1px solid var(--line);
+  }
+  .reviews-grid{
+    display:grid;
+    grid-template-columns:0.8fr 1.2fr;
+    gap:60px;
+    align-items:center;
+  }
+  .rating-block{
+    display:flex;
+    flex-direction:column;
+    gap:6px;
+  }
+  .rating-num{
+    font-family:var(--display);
+    font-weight:900;
+    font-size:96px;
+    color:var(--parchment);
+    line-height:0.9;
+  }
+  .stars{position:relative; display:inline-block; font-size:22px; line-height:1; letter-spacing:3px;}
+  .stars-track{color:rgba(244,233,216,0.18);}
+  .stars-fill{
+    position:absolute; top:0; left:0;
+    width:90%; overflow:hidden;
+    color:var(--saffron);
+    white-space:nowrap;
+  }
+  .rating-sub{font-family:var(--mono); font-size:13px; color:var(--parchment-dim); margin-top:4px;}
+  .rating-sub a{text-decoration:underline; text-underline-offset:3px;}
+  .rating-sub a:hover{color:var(--saffron);}
+
+  .chip-list{display:flex; flex-wrap:wrap; gap:10px; margin-top:24px;}
+  .chip{
+    font-family:var(--mono);
+    font-size:12.5px;
+    padding:9px 15px;
+    border:1px solid var(--line-strong);
+    border-radius:100px;
+    color:var(--parchment-dim);
+  }
+
+  .review-themes h3{font-size:17px; font-weight:600; color:var(--parchment); margin-bottom:6px; font-family:var(--body);}
+  .review-themes p{color:var(--parchment-dim); font-size:14.5px; max-width:48ch; margin-bottom:18px;}
+
+  /* ---------- Infos ---------- */
+  .infos{background:var(--ink);}
+  .infos-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:1px;
+    background:var(--line);
+    border:1px solid var(--line);
+    border-radius:16px;
+    overflow:hidden;
+  }
+  .info-card{
+    background:var(--ink-soft);
+    padding:36px 34px;
+  }
+  .info-card h3{
+    font-family:var(--mono);
+    font-size:12px;
+    text-transform:uppercase;
+    letter-spacing:0.1em;
+    color:var(--saffron);
+    margin-bottom:16px;
+  }
+  .info-line{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:11px 0;
+    border-bottom:1px solid var(--line);
+    font-size:14.5px;
+  }
+  .info-line:last-child{border-bottom:none;}
+  .info-line .k{color:var(--parchment-dim);}
+  .info-line .v{font-family:var(--mono); font-size:13.5px;}
+  .info-line a.v:hover{color:var(--saffron);}
+
+  .infos .cta-stack{display:flex; flex-direction:column; gap:12px; margin-top:22px;}
+  .infos .btn{justify-content:center; width:100%;}
+
+  /* ---------- Footer ---------- */
+  footer{
+    padding:54px 0 30px;
+    border-top:1px solid var(--line);
+  }
+  .foot-grid{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    flex-wrap:wrap;
+    gap:30px;
+    padding-bottom:34px;
+  }
+  .foot-links{display:flex; gap:26px; flex-wrap:wrap;}
+  .foot-links a{font-size:13.5px; color:var(--parchment-dim);}
+  .foot-links a:hover{color:var(--parchment);}
+  .foot-bottom{
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    gap:10px;
+    padding-top:24px;
+    border-top:1px solid var(--line);
+    font-family:var(--mono);
+    font-size:11.5px;
+    color:var(--parchment-dim);
+  }
+
+  /* ---------- Reveal ---------- */
+  .reveal{opacity:0; transform:translateY(22px); transition:opacity .7s ease, transform .7s ease;}
+  .reveal.in{opacity:1; transform:translateY(0);}
+
+  /* ---------- Responsive ---------- */
+  @media (max-width:980px){
+    .about-grid, .reviews-grid, .infos-grid{grid-template-columns:1fr;}
+    .why-grid{grid-template-columns:repeat(2,1fr);}
+    .ticket-grid{grid-template-columns:1fr;}
+    .grill-art{order:-1; max-width:340px; margin:0 auto;}
+    .rating-num{font-size:72px;}
+  }
+  @media (max-width:760px){
+    nav.links{
+      position:fixed;
+      top:0; right:0;
+      height:100vh;
+      width:78%;
+      max-width:320px;
+      background:var(--ink-soft);
+      flex-direction:column;
+      align-items:flex-start;
+      justify-content:center;
+      gap:26px;
+      padding:40px;
+      transform:translateX(100%);
+      transition:transform .35s ease;
+      border-left:1px solid var(--line-strong);
+    }
+    nav.links.open{transform:translateX(0);}
+    .burger{display:flex;}
+    .stat-row{flex-wrap:wrap;}
+    .stat{flex:1 1 50%; border-right:none; border-bottom:1px solid var(--line); padding-bottom:16px;}
+    .why-grid{grid-template-columns:1fr;}
+    section{padding:70px 0;}
+    .hero{padding-top:120px;}
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header id="siteHeader">
+  <div class="wrap">
+    <a href="#home" class="brand">
+      <span class="mark">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M12 2c2 3-1.5 4-1.5 7 0 2 1.5 3.5 3.5 3.5s3.5-1.7 3.5-3.8c0-2.2-1.7-3.2-1.7-5.4C18 5.5 20 9 20 13c0 4.4-3.6 8-8 8s-8-3.6-8-8c0-4 2.7-6.5 8-11z" fill="#15100D"/></svg>
+      </span>
+      <span>Grill du Chef<small>Café · Restaurant — Saada</small></span>
+    </a>
+
+    <nav class="links" id="navLinks">
+      <a href="#home">Accueil</a>
+      <a href="#about">Le lieu</a>
+      <a href="#menu">Menu</a>
+      <a href="#avis">Avis</a>
+      <a href="#infos">Itinéraire</a>
+      <a href="https://glovoapp.com/ma/fr/dar-bouazza/cafe-restaurant-grill-du-chef-drb?utm_source=google&utm_medium=organic&utm_campaign=google_reserve_place_order_action" target="_blank" rel="noopener" class="btn btn-primary">Commander</a>
+    </nav>
+
+    <button class="burger" id="burgerBtn" aria-label="Ouvrir le menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="home">
+  <div class="grate-bg"></div>
+  <div class="embers" id="embers"></div>
+
+  <div class="wrap hero-inner">
+    <div class="hero-top">
+      <span class="eyebrow">Café · Restaurant · Grill — Saada, Dar Bouazza</span>
+      <div class="seal">
+        <span class="ring">4,5</span>
+        <span class="txt">★★★★★ — <strong><a href="https://www.google.com/search?sca_esv=2abd8809e0387077&q=CAFE+RESTAURANT+GRILL+DU+CHEF+Avis" target="_blank" rel="noopener">19 avis Google</a></strong></span>
+      </div>
+    </div>
+
+    <h1 class="headline">Le feu de<br><em>charbon</em>, version<br>maison.</h1>
+
+    <p class="hero-sub">Grillades marquées au charbon de bois, tagines mijotés et café marocain — une adresse de quartier à Saada, Dar Bouazza.</p>
+
+    <div class="hero-meta">
+      <span class="item"><span class="dot-live"></span> Ouvert · Ferme à 23:00</span>
+      <span class="item">◆ 50–100 MAD / pers.</span>
+      <span class="item">◆ G69G+X3M, Saada</span>
+    </div>
+
+    <div class="hero-cta">
+      <a href="#menu" class="btn btn-primary">Voir le menu</a>
+      <a href="https://www.google.com/maps/dir/?api=1&destination=G69G%2BX3M+Saada+Dar+Bouazza" target="_blank" rel="noopener" class="btn btn-ghost">Itinéraire →</a>
+      <a href="tel:+212522066911" class="btn btn-ghost">Appeler · 05 22 06 69 11</a>
+    </div>
+  </div>
+</section>
+
+<div class="grate"><div class="flame-mark"><svg viewBox="0 0 24 24" fill="none"><path d="M12 2c2 3-1.5 4-1.5 7 0 2 1.5 3.5 3.5 3.5s3.5-1.7 3.5-3.8c0-2.2-1.7-3.2-1.7-5.4C18 5.5 20 9 20 13c0 4.4-3.6 8-8 8s-8-3.6-8-8c0-4 2.7-6.5 8-11z" fill="#DCA53F"/></svg></div></div>
+
+<!-- ============ ABOUT ============ -->
+<section class="about" id="about">
+  <div class="wrap about-grid">
+    <div class="about-copy reveal">
+      <span class="eyebrow">Notre grill</span>
+      <h2 style="font-size:clamp(28px,4vw,42px); margin:16px 0 22px; color:var(--parchment);">La braise fait le goût.</h2>
+      <p>À Saada, au cœur de Dar Bouazza, <strong>Grill du Chef</strong> sert une cuisine marocaine simple et généreuse : brochettes marquées au charbon de bois, tagines mijotés à l'ancienne et café servi du matin au soir.</p>
+      <p>Une adresse de quartier pensée pour le repas pris sur le pouce comme pour les tablées qui s'éternisent, avec un rapport qualité-prix qui fait revenir les habitués.</p>
+
+      <div class="stat-row">
+        <div class="stat"><span class="num">4,5★</span><span class="lbl">19 avis Google</span></div>
+        <div class="stat"><span class="num">50–100</span><span class="lbl">MAD / personne</span></div>
+        <div class="stat"><span class="num">23:00</span><span class="lbl">Heure de fermeture</span></div>
+      </div>
+    </div>
+
+    <div class="grill-art reveal">
+      <svg viewBox="0 0 200 200" fill="none">
+        <rect x="20" y="120" width="160" height="14" rx="3" fill="#DCA53F"/>
+        <rect x="20" y="120" width="160" height="14" rx="3" stroke="#15100D" stroke-opacity="0.15"/>
+        <g stroke="#DCA53F" stroke-width="6" stroke-linecap="round">
+          <line x1="34" y1="120" x2="34" y2="60"/>
+          <line x1="58" y1="120" x2="58" y2="50"/>
+          <line x1="82" y1="120" x2="82" y2="65"/>
+          <line x1="106" y1="120" x2="106" y2="48"/>
+          <line x1="130" y1="120" x2="130" y2="62"/>
+          <line x1="154" y1="120" x2="154" y2="55"/>
+        </g>
+        <g fill="#E1532A">
+          <circle cx="34" cy="55" r="6"/>
+          <circle cx="58" cy="45" r="6"/>
+          <circle cx="82" cy="60" r="6"/>
+          <circle cx="106" cy="43" r="6"/>
+          <circle cx="130" cy="57" r="6"/>
+          <circle cx="154" cy="50" r="6"/>
+        </g>
+        <rect x="10" y="134" width="180" height="8" rx="3" fill="#9C3A20"/>
+        <g fill="#E1532A" opacity="0.85">
+          <circle cx="40" cy="150" r="3"/><circle cx="60" cy="155" r="2.4"/><circle cx="85" cy="148" r="3.2"/>
+          <circle cx="110" cy="156" r="2.6"/><circle cx="135" cy="149" r="3"/><circle cx="160" cy="154" r="2.4"/>
+          <circle cx="50" cy="160" r="2"/><circle cx="100" cy="162" r="2.2"/><circle cx="150" cy="160" r="2"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHY ============ -->
+<section id="pourquoi">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow">Pourquoi venir</span>
+        <h2>Ce qui fait la maison.</h2>
+      </div>
+      <p>Une cuisine sans détour : du charbon, des produits simples, et un service pensé pour aller vite quand il le faut.</p>
+    </div>
+
+    <div class="why-grid reveal">
+      <div class="why-card">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2c2 3-1.5 4-1.5 7 0 2 1.5 3.5 3.5 3.5s3.5-1.7 3.5-3.8c0-2.2-1.7-3.2-1.7-5.4C18 5.5 20 9 20 13c0 4.4-3.6 8-8 8s-8-3.6-8-8c0-4 2.7-6.5 8-11z"/></svg></div>
+        <h3>Braise au charbon</h3>
+        <p>Brochettes et grillades marquées au feu de bois, comme il se doit.</p>
+      </div>
+      <div class="why-card">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 10c0-3.3 3.6-6 8-6s8 2.7 8 6-3.6 9-8 9-8-5.7-8-9Z"/><path d="M9 19v2M15 19v2"/></svg></div>
+        <h3>Cuisine maison</h3>
+        <p>Tagines mijotés et recettes marocaines simples, généreuses, sans chichi.</p>
+      </div>
+      <div class="why-card">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></div>
+        <h3>Service rapide</h3>
+        <p>Pour une pause déjeuner sans attendre, ou un dîner pris en famille.</p>
+      </div>
+      <div class="why-card">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a4 4 0 0 1 8 0v2"/></svg></div>
+        <h3>Sur place ou livré</h3>
+        <p>À table, à emporter, ou livré près de Dar Bouazza via Glovo.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="grate"><div class="flame-mark"><svg viewBox="0 0 24 24" fill="none"><path d="M12 2c2 3-1.5 4-1.5 7 0 2 1.5 3.5 3.5 3.5s3.5-1.7 3.5-3.8c0-2.2-1.7-3.2-1.7-5.4C18 5.5 20 9 20 13c0 4.4-3.6 8-8 8s-8-3.6-8-8c0-4 2.7-6.5 8-11z" fill="#2E6B5E"/></svg></div></div>
+
+<!-- ============ MENU ============ -->
+<section class="menu" id="menu">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow">La carte</span>
+        <h2>Quatre comptoirs,<br>une braise.</h2>
+      </div>
+      <p>Une sélection des incontournables — du grill au café, en passant par les mijotés.</p>
+    </div>
+
+    <div class="ticket-grid">
+      <div class="ticket reveal">
+        <div class="ticket-top">
+          <div><span class="tnum">N° 01 — COMPTOIR</span><h3>Brochettes &amp; Grillades</h3></div>
+        </div>
+        <div class="ticket-row"><span class="nm">Brochettes de poulet</span><span class="pr">35 MAD</span></div>
+        <div class="ticket-row"><span class="nm">Brochettes de bœuf</span><span class="pr">45 MAD</span></div>
+        <div class="ticket-row"><span class="nm">Kefta grillée</span><span class="pr">35 MAD</span></div>
+        <div class="ticket-row"><span class="nm">Merguez</span><span class="pr">30 MAD</span></div>
+        <div class="ticket-row"><span class="nm">Mixte grill<span>poulet, bœuf, kefta</span></span><span class="pr">70 MAD</span></div>
+      </div>
+
+      <div class="ticket reveal">
+        <div class="ticket-top">
+          <div><span class="tnum">N° 02 — COMPTOIR</span><h3>Tagines &amp; Mijotés</h3></div>
+        </div>
+        <div class="ticket-row"><span class="nm">Tagine kefta aux œufs</span><span class="pr">40 MAD</span></div>
+        <div class="ticket-row"><span class="nm">Tagine poulet<span>olives &amp; citron confit</span></span><span class="pr">50 MAD</span></div>
+        <div class="ticket-row"><span class="nm">Tagine viande aux pruneaux</span><span class="pr">60 MAD</span></div>
+        <div class="ticket-row"><span class="nm">Poulet grillé entier</span><span class="pr">80 MAD</span></div>
+        <div class="ticket-row"><span class="nm">Escalope de poulet</span><span class="pr">40 MAD</span></div>
+      </div>
+
+      <div class="ticket reveal">
+        <div class="ticket-top">
+          <div><span class="tnum">N° 03 — COMPTOIR</span><h3>Café &amp; Boissons</h3></div>
+        </div>
+        <div class="ticket-row"><span class="nm">Café marocain / Nous-Nous</span><span class="pr">8 MAD</span></div>
+        <div class="ticket-row"><span class="nm">Thé à la menthe</span><span class="pr">10 MAD</span></div>
+        <div class="ticket-row"><span class="nm">Jus d'orange pressé</span><span class="pr">15 MAD</span></div>
+        <div class="ticket-row"><span class="nm">Jus d'avocat</span><span class="pr">20 MAD</span></div>
+        <div class="ticket-row"><span class="nm">Eau / Soft</span><span class="pr">8–12 MAD</span></div>
+      </div>
+
+      <div class="ticket reveal">
+        <div class="ticket-top">
+          <div><span class="tnum">N° 04 — COMPTOIR</span><h3>Petit-déjeuner</h3></div>
+        </div>
+        <div class="ticket-row"><span class="nm">Msemen, Baghrir, Harcha</span><span class="pr">20 MAD</span></div>
+        <div class="ticket-row"><span class="nm">Omelette marocaine</span><span class="pr">25 MAD</span></div>
+        <div class="ticket-row"><span class="nm">Pain, beurre &amp; confiture</span><span class="pr">15 MAD</span></div>
+        <div class="ticket-row"><span class="nm">Formule café + viennoiserie</span><span class="pr">18 MAD</span></div>
+      </div>
+    </div>
+
+    <p class="menu-note">Carte indicative, sujette à modification — demandez la carte du jour sur place.</p>
+  </div>
+</section>
+
+<!-- ============ REVIEWS ============ -->
+<section class="reviews" id="avis">
+  <div class="wrap reviews-grid">
+    <div class="rating-block reveal">
+      <span class="eyebrow">Avis clients</span>
+      <span class="rating-num">4,5</span>
+      <div class="stars" aria-label="4,5 sur 5 étoiles">
+        <span class="stars-track">★★★★★</span>
+        <span class="stars-fill" style="width:90%;">★★★★★</span>
+      </div>
+      <span class="rating-sub">19 avis — <a href="https://www.google.com/search?sca_esv=2abd8809e0387077&q=CAFE+RESTAURANT+GRILL+DU+CHEF+Avis" target="_blank" rel="noopener">lire sur Google →</a></span>
+    </div>
+
+    <div class="review-themes reveal">
+      <h3>Ce que les clients retiennent</h3>
+      <p>D'après l'ensemble des avis Google, ce sont surtout la qualité des grillades et le rapport qualité-prix qui reviennent. Voici les thèmes les plus cités :</p>
+      <div class="chip-list">
+        <span class="chip">★ Grillades savoureuses</span>
+        <span class="chip">★ Bon rapport qualité-prix</span>
+        <span class="chip">★ Accueil convivial</span>
+        <span class="chip">★ Service rapide</span>
+        <span class="chip">★ Adresse de quartier</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="grate"><div class="flame-mark"><svg viewBox="0 0 24 24" fill="none"><path d="M12 2c2 3-1.5 4-1.5 7 0 2 1.5 3.5 3.5 3.5s3.5-1.7 3.5-3.8c0-2.2-1.7-3.2-1.7-5.4C18 5.5 20 9 20 13c0 4.4-3.6 8-8 8s-8-3.6-8-8c0-4 2.7-6.5 8-11z" fill="#E1532A"/></svg></div></div>
+
+<!-- ============ INFOS ============ -->
+<section class="infos" id="infos">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow">Infos pratiques</span>
+        <h2>Venir, appeler,<br>commander.</h2>
+      </div>
+      <p>À Saada, Dar Bouazza — ouvert tous les jours jusqu'à 23h.</p>
+    </div>
+
+    <div class="infos-grid reveal">
+      <div class="info-card">
+        <h3>Coordonnées</h3>
+        <div class="info-line"><span class="k">Adresse</span><a class="v" href="https://www.google.com/maps/dir/?api=1&destination=G69G%2BX3M+Saada+Dar+Bouazza" target="_blank" rel="noopener">G69G+X3M, Saada</a></div>
+        <div class="info-line"><span class="k">Téléphone</span><a class="v" href="tel:+212522066911">05 22 06 69 11</a></div>
+        <div class="info-line"><span class="k">Horaires</span><span class="v">Ferme à 23:00</span></div>
+        <div class="info-line"><span class="k">Budget</span><span class="v">50–100 MAD / pers.</span></div>
+        <div class="info-line"><span class="k">Catégorie</span><span class="v">Café · Restaurant · Grill</span></div>
+
+        <div class="cta-stack">
+          <a href="https://www.google.com/maps/dir/?api=1&destination=G69G%2BX3M+Saada+Dar+Bouazza" target="_blank" rel="noopener" class="btn btn-primary">Itinéraire sur Google Maps →</a>
+          <a href="tel:+212522066911" class="btn btn-ghost">Appeler le restaurant</a>
+        </div>
+      </div>
+
+      <div class="info-card">
+        <h3>Commander en ligne</h3>
+        <div class="info-line"><span class="k">Livraison</span><span class="v">Glovo</span></div>
+        <div class="info-line"><span class="k">Zone</span><span class="v">Dar Bouazza</span></div>
+        <div class="info-line"><span class="k">Avis Google</span><span class="v">4,5 ★ (19)</span></div>
+
+        <p style="margin:22px 0; color:var(--parchment-dim); font-size:14.5px;">Commandez vos grillades préférées sans bouger de chez vous — livraison via Glovo dans le secteur de Dar Bouazza.</p>
+
+        <div class="cta-stack">
+          <a href="https://glovoapp.com/ma/fr/dar-bouazza/cafe-restaurant-grill-du-chef-drb?utm_source=google&utm_medium=organic&utm_campaign=google_reserve_place_order_action" target="_blank" rel="noopener" class="btn btn-primary">Commander sur Glovo →</a>
+          <a href="#menu" class="btn btn-ghost">Revoir la carte</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <a href="#home" class="brand">
+        <span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M12 2c2 3-1.5 4-1.5 7 0 2 1.5 3.5 3.5 3.5s3.5-1.7 3.5-3.8c0-2.2-1.7-3.2-1.7-5.4C18 5.5 20 9 20 13c0 4.4-3.6 8-8 8s-8-3.6-8-8c0-4 2.7-6.5 8-11z" fill="#15100D"/></svg></span>
+        <span>Grill du Chef<small>Café · Restaurant — Saada</small></span>
+      </a>
+      <nav class="foot-links">
+        <a href="#about">Le lieu</a>
+        <a href="#menu">Menu</a>
+        <a href="#avis">Avis</a>
+        <a href="#infos">Itinéraire</a>
+        <a href="tel:+212522066911">05 22 06 69 11</a>
+      </nav>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Grill du Chef — Saada, Dar Bouazza</span>
+      <span>50–100 MAD / pers. · Ferme à 23:00</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Header scroll state
+  const header = document.getElementById('siteHeader');
+  window.addEventListener('scroll', () => {
+    header.classList.toggle('scrolled', window.scrollY > 30);
+  }, { passive:true });
+
+  // Mobile nav toggle
+  const burger = document.getElementById('burgerBtn');
+  const nav = document.getElementById('navLinks');
+  burger.addEventListener('click', () => {
+    const open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open);
+  });
+  nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    nav.classList.remove('open');
+    burger.setAttribute('aria-expanded', false);
+  }));
+
+  // Ember particles
+  const emberContainer = document.getElementById('embers');
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!reduceMotion) {
+    const count = window.innerWidth < 760 ? 10 : 18;
+    for (let i = 0; i < count; i++) {
+      const e = document.createElement('span');
+      e.className = 'ember-particle';
+      const left = Math.random() * 100;
+      const dur = 7 + Math.random() * 8;
+      const delay = Math.random() * 10;
+      const drift = (Math.random() * 60 - 30) + 'px';
+      e.style.left = left + '%';
+      e.style.animationDuration = dur + 's';
+      e.style.animationDelay = delay + 's';
+      e.style.setProperty('--drift', drift);
+      emberContainer.appendChild(e);
+    }
+  }
+
+  // Reveal on scroll
+  const revealEls = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window && !reduceMotion) {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold:0.15 });
+    revealEls.forEach(el => io.observe(el));
+  } else {
+    revealEls.forEach(el => el.classList.add('in'));
+  }
+</script>
+
+</body>
+</html>
